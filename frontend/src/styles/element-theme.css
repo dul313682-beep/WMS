@@ -1,0 +1,16 @@
+:root {
+  --el-color-primary: #2E7D32;
+  --el-color-primary-light-3: #4CAF50;
+  --el-color-primary-light-5: #7BC67E;
+  --el-color-primary-light-7: #A6D9A8;
+  --el-color-primary-light-8: #C5E7C7;
+  --el-color-primary-light-9: #E3F4E3;
+  --el-color-primary-dark-2: #256528;
+  --el-color-danger: #E53935;
+  --el-border-color: #E0E0E0;
+  --el-border-color-light: #EAEAEA;
+  --el-text-color-primary: #333333;
+  --el-bg-color-page: #F5F7FA;
+  --el-fill-color-light: #F5F7FA;
+  --el-border-radius-base: 4px;
+}

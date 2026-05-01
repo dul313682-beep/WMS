@@ -1,0 +1,253 @@
+:root {
+  --wms-primary: #2E7D32;
+  --wms-secondary: #4CAF50;
+  --wms-bg: #F5F7FA;
+  --wms-card: #FFFFFF;
+  --wms-border: #E0E0E0;
+  --wms-text: #333333;
+  --wms-danger: #E53935;
+  --wms-muted: #666666;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--wms-text);
+  background: var(--wms-bg);
+  font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.layout-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--wms-bg);
+}
+
+.layout-sidebar {
+  width: 220px;
+  background: var(--wms-primary);
+  box-shadow: none;
+}
+
+.layout-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.layout-content {
+  flex: 1;
+  padding: 20px;
+  background: var(--wms-bg);
+}
+
+.sidebar-wrapper {
+  height: 100vh;
+  overflow: auto;
+  background: var(--wms-primary);
+}
+
+.sidebar-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-menu {
+  border-right: none !important;
+}
+
+.sidebar-menu .el-menu-item {
+  margin: 8px 12px;
+  border-radius: 4px;
+}
+
+.sidebar-menu .el-menu-item.is-active {
+  background: var(--wms-secondary) !important;
+}
+
+.app-header {
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid var(--wms-border);
+}
+
+.app-header__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--wms-primary);
+}
+
+.app-header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header__user {
+  color: var(--wms-text);
+}
+
+.page-card {
+  background: var(--wms-card);
+  border: 1px solid var(--wms-border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.page-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.page-toolbar .toolbar-left,
+.page-toolbar .toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.table-footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.danger-text {
+  color: var(--wms-danger);
+  font-weight: 700;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  padding: 20px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid var(--wms-border);
+}
+
+.summary-card__label {
+  color: var(--wms-muted);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.summary-card__value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--wms-primary);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.chart-card {
+  background: #ffffff;
+  border: 1px solid var(--wms-border);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.chart-box {
+  height: 320px;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #F5F7FA;
+}
+
+.login-card {
+  width: 420px;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--wms-border);
+  border-radius: 10px;
+  padding: 32px 28px;
+}
+
+.login-title {
+  margin: 0 0 8px;
+  text-align: center;
+  color: var(--wms-primary);
+  font-size: 28px;
+}
+
+.login-subtitle {
+  margin: 0 0 28px;
+  text-align: center;
+  color: var(--wms-muted);
+}
+
+.el-table th.el-table__cell {
+  background: #F5F7FA !important;
+}
+
+.el-form-item {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 992px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout-shell {
+    flex-direction: column;
+  }
+
+  .layout-sidebar {
+    width: 100%;
+  }
+
+  .sidebar-wrapper {
+    height: auto;
+  }
+
+  .layout-content {
+    padding: 12px;
+  }
+
+  .page-card,
+  .chart-card,
+  .summary-card {
+    padding: 14px;
+  }
+}
